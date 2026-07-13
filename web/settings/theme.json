@@ -1,0 +1,37 @@
+{
+  "header": {
+    "height": 60
+  },
+  "tags": {
+    "visible": true,
+    "height": 50
+  },
+  "naiveThemeOverrides": {
+    "common": {
+      "primaryColor": "#1a365d",
+      "primaryColorHover": "#2c5282",
+      "primaryColorPressed": "#0f172a",
+      "primaryColorSuppl": "#3d5a80",
+
+      "infoColor": "#0c4a6e",
+      "infoColorHover": "#075985",
+      "infoColorPressed": "#082f49",
+      "infoColorSuppl": "#0369a1",
+
+      "successColor": "#166534",
+      "successColorHover": "#15803d",
+      "successColorPressed": "#14532d",
+      "successColorSuppl": "#22c55e",
+
+      "warningColor": "#b45309",
+      "warningColorHover": "#c2410c",
+      "warningColorPressed": "#9a3412",
+      "warningColorSuppl": "#d97706",
+
+      "errorColor": "#991b1b",
+      "errorColorHover": "#b91c1c",
+      "errorColorPressed": "#7f1d1d",
+      "errorColorSuppl": "#dc2626"
+    }
+  }
+}

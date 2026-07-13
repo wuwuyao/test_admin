@@ -1,0 +1,920 @@
+2026-01-06 15:30:28,157 [INFO] Tortoise-ORM shutdown
+2026-01-06 15:34:47,127 [INFO] HTTP Request: GET https://fapi.alpha-ex.org/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-06 15:34:47,129 [INFO] sign_str=timestamp=1767684886478
+2026-01-06 15:34:47,129 [INFO] signature=f597f26d908b216d3d63c7c51df54c54bbf68cfdcd4ecd3be2c10273557ef889
+2026-01-06 15:34:47,527 [INFO] HTTP Request: POST https://fapi.alpha-ex.org/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-06 15:42:49,138 [INFO] HTTP Request: GET https://fapi.alpha-ex.org/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-06 15:42:49,141 [INFO] sign_str=timestamp=1767685368497
+2026-01-06 15:42:49,144 [INFO] signature=b0718801f7a3b1266914e1932b9e4af67cabe764bd92e1166d7a2c46b577c19f
+2026-01-06 15:42:49,533 [INFO] HTTP Request: POST https://fapi.alpha-ex.org/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-06 15:42:49,577 [INFO] Tortoise-ORM shutdown
+2026-01-06 15:43:21,215 [INFO] Tortoise-ORM shutdown
+2026-01-06 15:43:35,314 [INFO] HTTP Request: GET https://fapi.alpha-ex.org/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-06 15:43:35,316 [INFO] sign_str=timestamp=1767685414673
+2026-01-06 15:43:35,317 [INFO] signature=da99985726e569f96d1939a568d39529b0f507a057137ecd8dbc200bd1f40d97
+2026-01-06 15:43:35,691 [INFO] HTTP Request: POST https://fapi.alpha-ex.org/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-06 15:47:13,960 [INFO] HTTP Request: GET https://fapi.alpha-ex.org/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-06 15:47:13,963 [INFO] sign_str=timestamp=1767685633314
+2026-01-06 15:47:13,964 [INFO] signature=0c5d1e6416fb0171e73d9757e3eef5dfd606c37e7f322cf8fea3460c9ef1943a
+2026-01-06 15:47:14,365 [INFO] HTTP Request: POST https://fapi.alpha-ex.org/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-06 15:47:14,394 [INFO] Tortoise-ORM shutdown
+2026-01-07 11:53:07,604 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:25:22,738 [INFO] HTTP Request: GET https://fapi.alpha-ex.org/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:25:22,741 [INFO] sign_str=timestamp=1767795922326
+2026-01-07 22:25:22,742 [INFO] signature=e62913f8e8e22ba1617c51bbadffe2fc152469f01c3571d9a228b85320ac066c
+2026-01-07 22:25:22,939 [INFO] HTTP Request: POST https://fapi.alpha-ex.org/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-07 22:26:04,551 [INFO] HTTP Request: GET https://fapi.alpha-ex.org/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:26:04,553 [INFO] sign_str=timestamp=1767795964138
+2026-01-07 22:26:04,554 [INFO] signature=a2632e3a7f163eafb67c8bc6763835d3f2988b6e3518d360a407b252a32d38f6
+2026-01-07 22:26:04,749 [INFO] HTTP Request: POST https://fapi.alpha-ex.org/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-07 22:30:04,929 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:30:04,929 [INFO] sign_str=timestamp=1767796204519
+2026-01-07 22:30:04,930 [INFO] signature=f3b0be88adf902b8af8a9a07637985141ed9b03cb500689511b361bb1fed4e65
+2026-01-07 22:30:05,119 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-07 22:30:05,207 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:34:54,825 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:34:54,826 [INFO] sign_str=listCustomID=[]&listOrderID=[]&listPositionID=[]&timestamp=1767796494410
+2026-01-07 22:34:54,827 [INFO] signature=b9ee0685bfb805d0da1d876a03cdb6ff109757fdf4d438251cbe2710ffd781b8
+2026-01-07 22:34:55,024 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:38:07,100 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:38:07,102 [INFO] sign_str=listCustomID=[]&listOrderID=[]&listPositionID=[]&timestamp=1767796686688
+2026-01-07 22:38:07,103 [INFO] signature=fdff603f7dd64a54f1702f64ed4c4903f6671b4dbd08c5c1e7c8b456593e18c9
+2026-01-07 22:38:07,285 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:38:07,328 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:38:55,686 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:38:55,689 [INFO] sign_str=timestamp=1767796735268
+2026-01-07 22:38:55,690 [INFO] signature=b5e384a6e1be10c38f06b1a8367eb45bd7c89cc514b642d0a4ae8167b892b41b
+2026-01-07 22:38:55,883 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:41:22,924 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:41:41,736 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:41:41,739 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&timestamp=1767796901317
+2026-01-07 22:41:41,739 [INFO] signature=bf0424f595cd4de3d7c2d768c276d9f9ce2b095e2ac51a4fe45a4587cb639f24
+2026-01-07 22:41:41,932 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 400 Bad Request"
+2026-01-07 22:46:09,910 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:46:22,066 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:46:22,067 [INFO] [Signature Debug] body_dict: {'symbol': '', 'listOrderID': [''], 'listCustomID': [''], 'listPositionID': [''], 'timestamp': 1767797181648}
+2026-01-07 22:46:22,067 [INFO] [Signature Debug] sorted_data: OrderedDict({'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797181648})
+2026-01-07 22:46:22,067 [INFO] [Signature Debug] filtered_data: {'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797181648}
+2026-01-07 22:46:22,067 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&symbol=&timestamp=1767797181648
+2026-01-07 22:46:22,067 [INFO] signature=d6c95946a94f4ccfcd53344656f1c1e3f3ba422d11770e59aa13db029f0b4655
+2026-01-07 22:46:22,254 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:52:04,580 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:52:17,544 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:52:17,547 [INFO] [Signature Debug] body_dict: {'symbol': '', 'listOrderID': [''], 'listCustomID': [''], 'listPositionID': [''], 'timestamp': 1767797537133}
+2026-01-07 22:52:17,548 [INFO] [Signature Debug] sorted_data: OrderedDict({'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797537133})
+2026-01-07 22:52:17,549 [INFO] [Signature Debug] filtered_data: {'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797537133}
+2026-01-07 22:52:17,550 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&symbol=""&timestamp=1767797537133
+2026-01-07 22:52:17,551 [INFO] signature=cf54a8efbabbb0416a0ec7973e16ac76acd0789ff6b3ac52acb8fd2b506fe970
+2026-01-07 22:52:17,728 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:53:50,506 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:53:50,509 [INFO] [Signature Debug] body_dict: {'symbol': '', 'listOrderID': [''], 'listCustomID': [''], 'listPositionID': [''], 'timestamp': 1767797630088}
+2026-01-07 22:53:50,509 [INFO] [Signature Debug] sorted_data: OrderedDict({'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797630088})
+2026-01-07 22:53:50,510 [INFO] [Signature Debug] filtered_data: {'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797630088}
+2026-01-07 22:53:50,510 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&symbol=""&timestamp=1767797630088
+2026-01-07 22:53:50,511 [INFO] signature=05e488ae12752888dc339b9ce96d982ca8da1517ce2a33dfa79574d020f9a89d
+2026-01-07 22:53:50,695 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:54:24,373 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:54:26,090 [INFO] [Signature Debug] body_dict: {'symbol': '', 'listOrderID': [''], 'listCustomID': [''], 'listPositionID': [''], 'timestamp': 1767797663555}
+2026-01-07 22:54:26,091 [INFO] [Signature Debug] sorted_data: OrderedDict({'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797663555})
+2026-01-07 22:54:26,092 [INFO] [Signature Debug] filtered_data: {'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797663555}
+2026-01-07 22:54:26,093 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&symbol=""&timestamp=1767797663555
+2026-01-07 22:54:26,094 [INFO] signature=577ddc7bead92b242c1405b4100577d5d8b461beac5e6a5453049d66c80f3509
+2026-01-07 22:54:26,788 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:57:45,878 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:57:45,879 [INFO] [Signature Debug] body_dict: {'symbol': '', 'listOrderID': [''], 'listCustomID': [''], 'listPositionID': [''], 'timestamp': 1767797865123}
+2026-01-07 22:57:45,879 [INFO] [Signature Debug] sorted_data: OrderedDict({'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797865123})
+2026-01-07 22:57:45,879 [INFO] [Signature Debug] filtered_data: {'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': '', 'timestamp': 1767797865123}
+2026-01-07 22:57:45,879 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&symbol=""&timestamp=1767797865123
+2026-01-07 22:57:45,879 [INFO] signature=ee35aa49aa54453c061f630ff4245c46a4f2460fa24c9f9688f52aaf18c2c185
+2026-01-07 22:57:46,542 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 22:57:46,586 [INFO] Tortoise-ORM shutdown
+2026-01-07 22:58:15,315 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 22:58:16,419 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'listOrderID': [''], 'listCustomID': [''], 'listPositionID': [''], 'timestamp': 1767797894647}
+2026-01-07 22:58:16,420 [INFO] [Signature Debug] sorted_data: OrderedDict({'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': 'btc_usdt', 'timestamp': 1767797894647})
+2026-01-07 22:58:16,421 [INFO] [Signature Debug] filtered_data: {'listCustomID': [''], 'listOrderID': [''], 'listPositionID': [''], 'symbol': 'btc_usdt', 'timestamp': 1767797894647}
+2026-01-07 22:58:16,422 [INFO] sign_str=listCustomID=[""]&listOrderID=[""]&listPositionID=[""]&symbol=btc_usdt&timestamp=1767797894647
+2026-01-07 22:58:16,423 [INFO] signature=eeb2a28437702d138e6f33dbbb80876e4970ee621d3f15697ad51b5203450aae
+2026-01-07 22:58:17,066 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 400 Bad Request"
+2026-01-07 23:00:19,176 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:00:39,759 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:00:39,762 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767798039188}
+2026-01-07 23:00:39,763 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767798039188})
+2026-01-07 23:00:39,764 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767798039188}
+2026-01-07 23:00:39,764 [INFO] sign_str=symbol=btc_usdt&timestamp=1767798039188
+2026-01-07 23:00:39,765 [INFO] signature=9c371d4b7e75402263955def3f68bb89178bab67d4c73ef6916dd561a6db8502
+2026-01-07 23:00:40,281 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:01:03,377 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:01:22,353 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:01:22,354 [INFO] [Signature Debug] body_dict: {'symbol': '', 'timestamp': 1767798076088}
+2026-01-07 23:01:22,354 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': '', 'timestamp': 1767798076088})
+2026-01-07 23:01:22,354 [INFO] [Signature Debug] filtered_data: {'symbol': '', 'timestamp': 1767798076088}
+2026-01-07 23:01:22,354 [INFO] sign_str=symbol=""&timestamp=1767798076088
+2026-01-07 23:01:22,355 [INFO] signature=9c6b58c82714d8d352e2147b32650d4c9ff9091c8cfb23bd9670f5138924aeeb
+2026-01-07 23:01:22,969 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:01:45,443 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:02:00,292 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:02:02,831 [INFO] [Signature Debug] body_dict: {'timestamp': 1767798119477}
+2026-01-07 23:02:02,832 [INFO] [Signature Debug] sorted_data: OrderedDict({'timestamp': 1767798119477})
+2026-01-07 23:02:02,832 [INFO] [Signature Debug] filtered_data: {'timestamp': 1767798119477}
+2026-01-07 23:02:02,832 [INFO] sign_str=timestamp=1767798119477
+2026-01-07 23:02:02,832 [INFO] signature=6a5ba03db12fbb319b43da3af9538bbddd450d2e62caf7f3187ed771c180d3c7
+2026-01-07 23:02:03,711 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:05:24,920 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:05:38,374 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:05:38,375 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767798337656}
+2026-01-07 23:05:38,375 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767798337656})
+2026-01-07 23:05:38,375 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767798337656}
+2026-01-07 23:05:38,375 [INFO] sign_str=symbol=btc_usdt&timestamp=1767798337656
+2026-01-07 23:05:38,376 [INFO] signature=10821f630ec10ee5ec618b678c7f21ce06ac164d6b2eef777347bccfa2a1c729
+2026-01-07 23:05:38,943 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:08:52,445 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:09:20,543 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:09:20,547 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767798559736}
+2026-01-07 23:09:20,547 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767798559736})
+2026-01-07 23:09:20,548 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767798559736}
+2026-01-07 23:09:20,548 [INFO] sign_str=symbol=btc_usdt&timestamp=1767798559736
+2026-01-07 23:09:20,549 [INFO] signature=212144c202ed4c7f02a60cf0c230bb63f6110fb717bac8fa40055d965bbe0428
+2026-01-07 23:09:21,218 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-07 23:10:00,023 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:10:00,024 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767798599451}
+2026-01-07 23:10:00,024 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767798599451})
+2026-01-07 23:10:00,024 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767798599451}
+2026-01-07 23:10:00,024 [INFO] sign_str=symbol=btc_usdt&timestamp=1767798599451
+2026-01-07 23:10:00,024 [INFO] signature=6a8a266e886e905f761c0f0fcc2e8890692a28d26a99f172c455a120e2797487
+2026-01-07 23:10:00,445 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-07 23:10:29,417 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:10:29,417 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767798628871}
+2026-01-07 23:10:29,417 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767798628871})
+2026-01-07 23:10:29,417 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767798628871}
+2026-01-07 23:10:29,417 [INFO] sign_str=symbol=btc_usdt&timestamp=1767798628871
+2026-01-07 23:10:29,418 [INFO] signature=61a15612528fce8250826c197d1e3aa129428866894472d0334594954d5ef0b0
+2026-01-07 23:10:29,843 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/closeAll "HTTP/1.1 200 OK"
+2026-01-07 23:13:54,747 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:23:55,069 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:25:49,875 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:26:07,668 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:26:07,672 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767799566834}
+2026-01-07 23:26:07,673 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767799566834})
+2026-01-07 23:26:07,674 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767799566834}
+2026-01-07 23:26:07,675 [INFO] sign_str=symbol=btc_usdt&timestamp=1767799566834
+2026-01-07 23:26:07,675 [INFO] signature=a1fea92bbc737ab4ab17de00c6e45d249312f07343b9b355f8749136abc65d40
+2026-01-07 23:26:08,075 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:27:14,889 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:27:14,892 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767799633491}
+2026-01-07 23:27:14,893 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767799633491})
+2026-01-07 23:27:14,893 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767799633491}
+2026-01-07 23:27:14,894 [INFO] sign_str=symbol=btc_usdt&timestamp=1767799633491
+2026-01-07 23:27:14,896 [INFO] signature=5bc5c8aa1d6d10d0219b41a3e221b866125ed5cae7876c795719a64dc5e28386
+2026-01-07 23:27:15,289 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:30:21,835 [INFO] Tortoise-ORM shutdown
+2026-01-07 23:31:25,128 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:31:25,132 [INFO] [Signature Debug] body_dict: {'symbol': 'eth_usdt', 'timestamp': 1767799884547}
+2026-01-07 23:31:25,132 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'eth_usdt', 'timestamp': 1767799884547})
+2026-01-07 23:31:25,133 [INFO] [Signature Debug] filtered_data: {'symbol': 'eth_usdt', 'timestamp': 1767799884547}
+2026-01-07 23:31:25,134 [INFO] sign_str=symbol=eth_usdt&timestamp=1767799884547
+2026-01-07 23:31:25,135 [INFO] signature=16aa97ef05201787604b1e562172ccfedb320034d96639d86bbaf3a5535735de
+2026-01-07 23:31:25,530 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-07 23:33:59,380 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-07 23:33:59,382 [INFO] [Signature Debug] body_dict: {'symbol': 'eth_usdt', 'timestamp': 1767800038831}
+2026-01-07 23:33:59,383 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'eth_usdt', 'timestamp': 1767800038831})
+2026-01-07 23:33:59,384 [INFO] [Signature Debug] filtered_data: {'symbol': 'eth_usdt', 'timestamp': 1767800038831}
+2026-01-07 23:33:59,384 [INFO] sign_str=symbol=eth_usdt&timestamp=1767800038831
+2026-01-07 23:33:59,385 [INFO] signature=fe21cc55b80b049caa2419440bdda4ea6114616a17287337f72e3cffa1b2f30b
+2026-01-07 23:33:59,808 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 00:05:36,492 [INFO] Tortoise-ORM shutdown
+2026-01-08 00:19:44,672 [INFO] Tortoise-ORM shutdown
+2026-01-08 00:23:48,612 [INFO] Tortoise-ORM shutdown
+2026-01-08 00:28:06,242 [INFO] Tortoise-ORM shutdown
+2026-01-08 00:28:22,971 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:28:22,975 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767803302089}
+2026-01-08 00:28:22,975 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803302089})
+2026-01-08 00:28:22,976 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803302089}
+2026-01-08 00:28:22,976 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803302089
+2026-01-08 00:28:22,977 [INFO] signature=212324de826ce26b23d86b9f4e1f05b3e3d898b5efc14f0b31271dcbfaf6f20d
+2026-01-08 00:28:23,897 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 00:28:25,207 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:28:25,210 [INFO] [Signature Debug] body_dict: {'timestamp': 1767803304562, 'symbol': 'btc_usdt'}
+2026-01-08 00:28:25,211 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803304562})
+2026-01-08 00:28:25,211 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803304562}
+2026-01-08 00:28:25,212 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803304562
+2026-01-08 00:28:25,213 [INFO] signature=946c5568d5a7b59d6b3566ecf150a5356eb5d7aa7ad9a766df290e112e3b2e27
+2026-01-08 00:28:25,730 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767803304562&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 00:28:26,252 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:28:26,255 [INFO] [Signature Debug] body_dict: {'customID': '', 'symbol': 'btc_usdt', 'type': 1, 'side': 1, 'leverage': 10, 'amount': '0.2', 'price': '89000', 'timestamp': 1767803305577}
+2026-01-08 00:28:26,255 [INFO] [Signature Debug] sorted_data: OrderedDict({'amount': '0.2', 'leverage': 10, 'price': '89000', 'side': 1, 'symbol': 'btc_usdt', 'timestamp': 1767803305577, 'type': 1})
+2026-01-08 00:28:26,256 [INFO] [Signature Debug] filtered_data: {'amount': '0.2', 'leverage': 10, 'price': '89000', 'side': 1, 'symbol': 'btc_usdt', 'timestamp': 1767803305577, 'type': 1}
+2026-01-08 00:28:26,257 [INFO] sign_str=amount=0.2&leverage=10&price=89000&side=1&symbol=btc_usdt&timestamp=1767803305577&type=1
+2026-01-08 00:28:26,258 [INFO] signature=57e80104aa342dcee103652ee247a8361ce99c54a299a525d03d3583a8cdf8ed
+2026-01-08 00:28:26,774 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 00:33:11,110 [INFO] Tortoise-ORM shutdown
+2026-01-08 00:34:11,814 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:34:11,815 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767803651235}
+2026-01-08 00:34:11,815 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803651235})
+2026-01-08 00:34:11,815 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803651235}
+2026-01-08 00:34:11,815 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803651235
+2026-01-08 00:34:11,816 [INFO] signature=7fea560f8fd4a7853a7c05f7b56183682e79d75927d6eea443b6f487b27da834
+2026-01-08 00:34:12,380 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 00:34:14,564 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:34:14,567 [INFO] [Signature Debug] body_dict: {'timestamp': 1767803653980, 'symbol': 'btc_usdt'}
+2026-01-08 00:34:14,567 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803653980})
+2026-01-08 00:34:14,568 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803653980}
+2026-01-08 00:34:14,569 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803653980
+2026-01-08 00:34:14,570 [INFO] signature=7e53fe4fe01f98a795c94c01326b021c00388081f0cbad5d0de0200d2038223c
+2026-01-08 00:34:14,975 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767803653980&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 00:34:17,751 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:34:17,752 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767803656824}
+2026-01-08 00:34:17,752 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803656824})
+2026-01-08 00:34:17,752 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803656824}
+2026-01-08 00:34:17,752 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803656824
+2026-01-08 00:34:17,752 [INFO] signature=eaba7b011e21eeba6365caa92617d17d26413c9a859d2f026a9719e985fe30e5
+2026-01-08 00:34:18,331 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 00:34:19,398 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:34:19,399 [INFO] [Signature Debug] body_dict: {'timestamp': 1767803658839, 'symbol': 'btc_usdt'}
+2026-01-08 00:34:19,399 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803658839})
+2026-01-08 00:34:19,399 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803658839}
+2026-01-08 00:34:19,399 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803658839
+2026-01-08 00:34:19,399 [INFO] signature=b8c5672d74b555a46220dc67f860f8ab5673240d7d548174db9e2554ef817f01
+2026-01-08 00:34:19,811 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767803658839&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 00:35:41,914 [INFO] Tortoise-ORM shutdown
+2026-01-08 00:36:16,999 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:36:17,002 [INFO] [Signature Debug] body_dict: {'symbol': 'btc_usdt', 'timestamp': 1767803776314}
+2026-01-08 00:36:17,003 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803776314})
+2026-01-08 00:36:17,003 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803776314}
+2026-01-08 00:36:17,004 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803776314
+2026-01-08 00:36:17,005 [INFO] signature=edf22ce25f32635dc9199e0d59cb0a0e78e5575e94d56f4578c6e9584b9323e8
+2026-01-08 00:36:17,526 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 00:36:18,977 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:36:18,980 [INFO] [Signature Debug] body_dict: {'timestamp': 1767803778316, 'symbol': 'btc_usdt'}
+2026-01-08 00:36:18,981 [INFO] [Signature Debug] sorted_data: OrderedDict({'symbol': 'btc_usdt', 'timestamp': 1767803778316})
+2026-01-08 00:36:18,981 [INFO] [Signature Debug] filtered_data: {'symbol': 'btc_usdt', 'timestamp': 1767803778316}
+2026-01-08 00:36:18,982 [INFO] sign_str=symbol=btc_usdt&timestamp=1767803778316
+2026-01-08 00:36:18,983 [INFO] signature=91173d5ee94d65c45381a765f70f5dd00c4202feab2be65f66b4599fda487fa8
+2026-01-08 00:36:19,540 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767803778316&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 00:36:20,165 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:36:20,166 [INFO] [Signature Debug] body_dict: {'customID': '', 'symbol': 'btc_usdt', 'type': 1, 'side': 1, 'amount': '0.2', 'price': '89000', 'timestamp': 1767803779377}
+2026-01-08 00:36:20,166 [INFO] [Signature Debug] sorted_data: OrderedDict({'amount': '0.2', 'price': '89000', 'side': 1, 'symbol': 'btc_usdt', 'timestamp': 1767803779377, 'type': 1})
+2026-01-08 00:36:20,166 [INFO] [Signature Debug] filtered_data: {'amount': '0.2', 'price': '89000', 'side': 1, 'symbol': 'btc_usdt', 'timestamp': 1767803779377, 'type': 1}
+2026-01-08 00:36:20,166 [INFO] sign_str=amount=0.2&price=89000&side=1&symbol=btc_usdt&timestamp=1767803779377&type=1
+2026-01-08 00:36:20,167 [INFO] signature=d58f1636a69d4a634fbb9690fc29d4441e1c786c3808b130c58b2a5c0b412897
+2026-01-08 00:36:20,832 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 400 Bad Request"
+2026-01-08 00:41:02,566 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:41:02,567 [INFO] sign_str=symbol=btc_usdt&timestamp=1767804061686
+2026-01-08 00:41:02,567 [INFO] signature=29c8ceb02a11821553d4d1cfa0784dac23701d739c7b2fb788d4bb81ca83959a
+2026-01-08 00:41:03,272 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 00:41:04,802 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:41:04,805 [INFO] sign_str=symbol=btc_usdt&timestamp=1767804064081
+2026-01-08 00:41:04,806 [INFO] signature=ba2410c639b120451a021fb3753fe43f0405d39b618c745c4b0546c7d55aa8a3
+2026-01-08 00:41:05,446 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767804064081&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 00:41:06,086 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 00:41:06,088 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767804065287&type=1
+2026-01-08 00:41:06,089 [INFO] signature=6b5778cb2c55a507b4fffa5ee230ef6369cb0c1d74a1596de95cea26ab4873dd
+2026-01-08 00:41:06,718 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 00:44:13,949 [INFO] Tortoise-ORM shutdown
+2026-01-08 10:32:40,070 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:40,073 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839558205
+2026-01-08 10:32:40,074 [INFO] signature=d553767ac906b59d627c4958a88327d084b749cfa7a5952d78bbfca1996d2803
+2026-01-08 10:32:40,476 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:32:41,368 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:41,371 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839559503
+2026-01-08 10:32:41,372 [INFO] signature=35ecc2c9ce14d4dfb86dbc6894a163c53b906ce5cf1c2d8273e77a852b04db72
+2026-01-08 10:32:41,773 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839559503&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:32:42,181 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:42,182 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839560311&type=1
+2026-01-08 10:32:42,182 [INFO] signature=cf834dc3091ad8f3bd8ecfe4e43078f869b555f39925943b24d8c9fc915de3c6
+2026-01-08 10:32:42,587 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:32:44,266 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:44,269 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839562400
+2026-01-08 10:32:44,270 [INFO] signature=38d1f09bdfa6687887feb19c83d6732f1051781beae66c35105210beef7b9dda
+2026-01-08 10:32:44,684 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:32:45,754 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:45,755 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839563881
+2026-01-08 10:32:45,755 [INFO] signature=26b42280c04c2883d25bb5a0997e0183ed6dcf5901114b4327d7601250eeed09
+2026-01-08 10:32:46,166 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839563881&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:32:46,587 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:46,590 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839564710&type=1
+2026-01-08 10:32:46,591 [INFO] signature=10561f8251d9419f80d5975684aac970289288f822eee8574a56252dfc734778
+2026-01-08 10:32:47,006 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:32:48,676 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:48,679 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839566803
+2026-01-08 10:32:48,679 [INFO] signature=1c4292728ea4c18a79e0a2f0affa6fa1866a9db8f549bf49c3e7840efc4247f9
+2026-01-08 10:32:49,086 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:32:50,171 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:50,174 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839568302
+2026-01-08 10:32:50,175 [INFO] signature=e35a67b89097ed2d73dc5a38c25c85f6cd0b8b78a7c837b108be6e68dcf19d0c
+2026-01-08 10:32:50,598 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839568302&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:32:51,017 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:51,020 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839569149&type=1
+2026-01-08 10:32:51,021 [INFO] signature=ba8721815e3dee7953df4135285750e8c20f02916761280abac931077a7c5ec7
+2026-01-08 10:32:51,441 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:32:52,975 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:52,977 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839571111
+2026-01-08 10:32:52,978 [INFO] signature=53ab526dde3bc8943d5fc6c2bf9ede809296f101866a26b9604da68a264dec94
+2026-01-08 10:32:53,397 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:32:54,479 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:54,482 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839572601
+2026-01-08 10:32:54,483 [INFO] signature=9eb8b56afe406e576ae575cebfac258f41c1a0648f723f97cd57fbc2736d3910
+2026-01-08 10:32:54,896 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839572601&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:32:55,315 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:55,317 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839573438&type=1
+2026-01-08 10:32:55,317 [INFO] signature=d7366864eb98d95709534d062227b553d32c2d46dc2b3b3f035b2586356619ff
+2026-01-08 10:32:55,732 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:32:57,417 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:57,420 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839575549
+2026-01-08 10:32:57,421 [INFO] signature=b0225f09eea1ea61c881c8ed0f586a8ccc2f7ce0b16e715e18ed9085dc86581a
+2026-01-08 10:32:57,835 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:32:58,726 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:58,728 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839576852
+2026-01-08 10:32:58,730 [INFO] signature=d193a5b5fd3f30908e75d9e6b2970f7d2ae79e491533c21e2c5949344a23cee6
+2026-01-08 10:32:59,137 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839576852&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:32:59,551 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:32:59,554 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839577672&type=1
+2026-01-08 10:32:59,555 [INFO] signature=531003d3c6ac7c8ad0d57c06b9c5d97b279cb57f63ee2e0171e4d7ac520acd71
+2026-01-08 10:32:59,967 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:01,607 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:01,609 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839579743
+2026-01-08 10:33:01,609 [INFO] signature=0b2b347e1c28586306d66f95b3a031eb4e4c83219b001e5106ff269cd103f986
+2026-01-08 10:33:02,007 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:02,909 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:02,910 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839581038
+2026-01-08 10:33:02,910 [INFO] signature=eef9b07d4a88cb8ed7ba0336939fac0a39560f75d1c35f8e4a5bdbf5c64c9132
+2026-01-08 10:33:03,322 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839581038&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:03,732 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:03,733 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839581861&type=1
+2026-01-08 10:33:03,733 [INFO] signature=d0dbb8e89d514f99bbf5dc8478cdd9dd441a85901dcab3b623a463badf40b4ec
+2026-01-08 10:33:04,147 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:05,816 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:05,817 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839583954
+2026-01-08 10:33:05,817 [INFO] signature=777f7e5f917e543ec4210468de66f5bbd2669dafbe2b696988113d200cc92c3d
+2026-01-08 10:33:06,230 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:07,270 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:07,271 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839585394
+2026-01-08 10:33:07,272 [INFO] signature=2eff808a420220751948034c8ebb65d519519819c72eb24f34d7b6ecc98824bf
+2026-01-08 10:33:07,829 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839585394&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:08,220 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:08,221 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839586357&type=1
+2026-01-08 10:33:08,221 [INFO] signature=0115852a913056cd0995c077282c3ea9b07e5d7c9a8c12a9844cbc3655ad1a3f
+2026-01-08 10:33:08,614 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:10,273 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:10,275 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839588410
+2026-01-08 10:33:10,275 [INFO] signature=7306365a135547ac1dd15ff1a2a69f4422faab596b051d59c56ce1132ea44ebb
+2026-01-08 10:33:10,681 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:11,739 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:11,741 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839589867
+2026-01-08 10:33:11,742 [INFO] signature=f1a32ee9358f9a643a7d7503757830e41978213a6356c75231f6c406ee9d51cd
+2026-01-08 10:33:12,155 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839589867&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:12,563 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:12,565 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839590692&type=1
+2026-01-08 10:33:12,565 [INFO] signature=80e67766f2073336bac0163f3103ab69cfa769e12b246127e5d966725f7d737c
+2026-01-08 10:33:12,981 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:14,666 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:14,666 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839592798
+2026-01-08 10:33:14,666 [INFO] signature=37059ecb3d74ddd368e40d0e8608858fc8639bff715ca5a637397012f6b25ac2
+2026-01-08 10:33:15,073 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:16,120 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:16,122 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839594245
+2026-01-08 10:33:16,123 [INFO] signature=0fb63ad3019aa7abc2558c59ce5c1a4538af331944e8dbe82d80054fb97aa1e8
+2026-01-08 10:33:16,532 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839594245&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:16,943 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:16,946 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839595071&type=1
+2026-01-08 10:33:16,947 [INFO] signature=f565c404eaa535db3a89360097d80f34a09fe597e2c990a52bccd5dbbacd2494
+2026-01-08 10:33:17,360 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:18,870 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:18,871 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839597008
+2026-01-08 10:33:18,871 [INFO] signature=d459a418f4510578ac7b7c3efb3089522ca4ce03caf06f7b7fd319049612f3c1
+2026-01-08 10:33:19,286 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:20,301 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:20,302 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839598434
+2026-01-08 10:33:20,302 [INFO] signature=bd691a5ced0884ccb3c031cdce07082f67411aa010c108954140575a59bad62f
+2026-01-08 10:33:20,689 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839598434&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:21,077 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:21,079 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839599212&type=1
+2026-01-08 10:33:21,079 [INFO] signature=b046f5e4350a8122c000330abbd189e3fd8abd8b407f1cdb50865013fb3bc800
+2026-01-08 10:33:21,473 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:23,129 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:23,129 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839601258
+2026-01-08 10:33:23,130 [INFO] signature=3e80c8c7ed82637874ed4fd9d39b31ad1490c4fe0374b00a27ccf75d71b5e2e7
+2026-01-08 10:33:23,532 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:24,423 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:24,426 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839602550
+2026-01-08 10:33:24,427 [INFO] signature=8f21c64cb71a5eb3a88f86c37472cbb628e3da17ae6eca4e3bf34af9ea0ee4ca
+2026-01-08 10:33:24,834 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839602550&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:25,249 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:25,251 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839603373&type=1
+2026-01-08 10:33:25,252 [INFO] signature=3fa4bf2880543b16f290fe9b1ac249d8aa3f7b0b02ac5d45cc326651710e8514
+2026-01-08 10:33:25,661 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:27,143 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:27,146 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839605275
+2026-01-08 10:33:27,147 [INFO] signature=3fc17ff34e90aef356d979b38907393dc115b5f08f67c3171ad9598bf15c26d6
+2026-01-08 10:33:27,540 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:28,576 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:28,577 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839606712
+2026-01-08 10:33:28,578 [INFO] signature=d348ccd30d72f3bf4e6bd020355452c4d555cc1020746990c4b49c529a1f83ee
+2026-01-08 10:33:28,982 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839606712&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:29,387 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:29,389 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839607523&type=1
+2026-01-08 10:33:29,390 [INFO] signature=2df3618f5adc6a246f6e01c5a93c5cf111cef01f69580b3b96147c93d400fce2
+2026-01-08 10:33:29,794 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:33:31,488 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:31,490 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839609616
+2026-01-08 10:33:31,490 [INFO] signature=11939d811cec0a1d8de3dadebc136c20dfcd831e3c72b306c80d839823d9ea68
+2026-01-08 10:33:31,909 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 10:33:32,963 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:32,964 [INFO] sign_str=symbol=btc_usdt&timestamp=1767839611097
+2026-01-08 10:33:32,964 [INFO] signature=6f7b2a3aa7e28c29c0ac790d8559fb1301089c91561a3ab341c93f03d41d8353
+2026-01-08 10:33:33,371 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767839611097&symbol=btc_usdt "HTTP/1.1 200 OK"
+2026-01-08 10:33:33,783 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 10:33:33,784 [INFO] sign_str=amount=0.2&leverage=100&price=89000&side=1&symbol=btc_usdt&timestamp=1767839611916&type=1
+2026-01-08 10:33:33,784 [INFO] signature=c94a8b7a78a3ab4b8e12f2f3c15c763115445d6b95604828fd6ed283522b035e
+2026-01-08 10:33:34,197 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 10:44:40,406 [INFO] Tortoise-ORM shutdown
+2026-01-08 13:50:57,910 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 13:50:57,913 [INFO] sign_str=symbol=eth_usdt&timestamp=1767851457714
+2026-01-08 13:50:57,914 [INFO] signature=f455b61c94c1fff58483bc67e8c9787ca44fe9b25b26372a28be5e683172f9e1
+2026-01-08 13:50:58,333 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 13:50:59,380 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 13:50:59,381 [INFO] sign_str=symbol=eth_usdt&timestamp=1767851459193
+2026-01-08 13:50:59,381 [INFO] signature=8272242c6f6cd813061ac30b49859507f925fe864a106288fc7f6d6bcc4b2c06
+2026-01-08 13:50:59,785 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767851459193&symbol=eth_usdt "HTTP/1.1 200 OK"
+2026-01-08 13:51:00,196 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 13:51:00,199 [INFO] sign_str=amount=0.1&leverage=100&price=2975&side=1&symbol=eth_usdt&timestamp=1767851460011&type=1
+2026-01-08 13:51:00,200 [INFO] signature=11a29ade67a0d8e230e18d82987da53243f5cf8350ec94a1ff77a7e4e933fdf4
+2026-01-08 14:33:48,764 [INFO] Tortoise-ORM shutdown
+2026-01-08 15:00:36,678 [INFO] Tortoise-ORM shutdown
+2026-01-08 15:21:47,252 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:47,252 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856907035
+2026-01-08 15:21:47,253 [INFO] signature=eb12e493aa9023377a3d2212f0890702a5dd14bc0ce489ffba152642778e4d71
+2026-01-08 15:21:47,680 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 15:21:49,618 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:49,619 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856909393
+2026-01-08 15:21:49,619 [INFO] signature=2b531f0f5fbe99204d05833c1ec4dabb7bb6b2e63775e6a36c53d1c54e7c4247
+2026-01-08 15:21:50,009 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767856909393&symbol=eth_usdt "HTTP/1.1 200 OK"
+2026-01-08 15:21:50,406 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:50,409 [INFO] sign_str=amount=0.1&leverage=100&price=2975&side=1&symbol=eth_usdt&timestamp=1767856910180&type=1
+2026-01-08 15:21:50,410 [INFO] signature=7a8d726d7d865336e53acc324b1191c03f0baf5d6e4525192e05014796eb7e52
+2026-01-08 15:21:50,806 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:21:51,725 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:51,728 [INFO] sign_str=amount=0.1&leverage=100&price=2800&side=1&symbol=eth_usdt&timestamp=1767856911490&type=1
+2026-01-08 15:21:51,729 [INFO] signature=21f5814632ea04bf4d5235d9b57350ef401fb8fe4f53dc44e18248217cb7f628
+2026-01-08 15:21:52,130 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:21:53,955 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:53,957 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856913727
+2026-01-08 15:21:53,958 [INFO] signature=70b58278b05968af3c36b690f8aca0dee2422c53bb5394ac947730a083c08f82
+2026-01-08 15:21:54,362 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 15:21:55,385 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:55,388 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856915163
+2026-01-08 15:21:55,389 [INFO] signature=a9fe683c0de655c0e7c8eb1c0b0098f3a666227e71feac7987386aa248873077
+2026-01-08 15:21:55,782 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767856915163&symbol=eth_usdt "HTTP/1.1 200 OK"
+2026-01-08 15:21:56,172 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:56,175 [INFO] sign_str=amount=0.1&leverage=100&price=2975&side=1&symbol=eth_usdt&timestamp=1767856915951&type=1
+2026-01-08 15:21:56,175 [INFO] signature=a25d2a1df792b3a570095fed93a44aec2e59ffec550e0cad8838b84c606e918d
+2026-01-08 15:21:56,571 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:21:57,467 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:21:57,470 [INFO] sign_str=amount=0.1&leverage=100&price=2800&side=1&symbol=eth_usdt&timestamp=1767856917244&type=1
+2026-01-08 15:21:57,471 [INFO] signature=e43cbfa1d32e998901bdc7e95b1bda42499bf9d0a1ca1f5a671a0c366cef3f5b
+2026-01-08 15:21:57,864 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:22:00,173 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:00,174 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856919952
+2026-01-08 15:22:00,175 [INFO] signature=558a0b76799391183e42c2ee509141eb7db1941318d0b9e1366a50603d0b94b8
+2026-01-08 15:22:00,572 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 15:22:01,697 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:01,700 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856921459
+2026-01-08 15:22:01,701 [INFO] signature=65bb410793b14b3d87c4f79f52112902d3e835a7ac7cff98e0e688396a968ead
+2026-01-08 15:22:02,149 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767856921459&symbol=eth_usdt "HTTP/1.1 200 OK"
+2026-01-08 15:22:02,588 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:02,589 [INFO] sign_str=amount=0.1&leverage=100&price=2975&side=1&symbol=eth_usdt&timestamp=1767856922353&type=1
+2026-01-08 15:22:02,589 [INFO] signature=426fa08a7add969cf3c18752b3b9b87c54d5bb9c3a4c51206ae2c85c5945074f
+2026-01-08 15:22:03,020 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:22:03,953 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:03,954 [INFO] sign_str=amount=0.1&leverage=100&price=2800&side=1&symbol=eth_usdt&timestamp=1767856923722&type=1
+2026-01-08 15:22:03,954 [INFO] signature=37e2ce6015974ed2077f987658ecbaf35fe4a73c163dc18a2075558e8760c6df
+2026-01-08 15:22:04,382 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:22:05,963 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:05,968 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856925731
+2026-01-08 15:22:05,968 [INFO] signature=46b44988be07a61028c8d62524d8efcc1892290d85cb21d881e8a87f791b7d64
+2026-01-08 15:22:06,372 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 15:22:07,394 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:07,397 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856927166
+2026-01-08 15:22:07,398 [INFO] signature=3ae5ce28fe068fc2561a9b79e5853cfde66d3da1e18d6cac356a5ff00c3aeb89
+2026-01-08 15:22:07,803 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767856927166&symbol=eth_usdt "HTTP/1.1 200 OK"
+2026-01-08 15:22:08,213 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:08,213 [INFO] sign_str=amount=0.1&leverage=100&price=2975&side=1&symbol=eth_usdt&timestamp=1767856927979&type=1
+2026-01-08 15:22:08,214 [INFO] signature=ae2954a4c16299992110eab24b25e7a37ac9217a7c26aa43cbb28a920cc6dccd
+2026-01-08 15:22:08,621 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:22:09,540 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:09,543 [INFO] sign_str=amount=0.1&leverage=100&price=2800&side=1&symbol=eth_usdt&timestamp=1767856929309&type=1
+2026-01-08 15:22:09,544 [INFO] signature=4d2ab7481310c0762ff4aaadc2879dcde4f0f52b78785d0113629e5c2f47676e
+2026-01-08 15:22:09,950 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:22:11,706 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:13,413 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856931463
+2026-01-08 15:22:13,414 [INFO] signature=f4c5831466748b5a8b0fefe46296d2089878a67fe28fa1287e87c9b949beba88
+2026-01-08 15:22:13,839 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/batchCancel "HTTP/1.1 200 OK"
+2026-01-08 15:22:14,945 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:14,948 [INFO] sign_str=symbol=eth_usdt&timestamp=1767856934707
+2026-01-08 15:22:14,949 [INFO] signature=21fba1cc6ab6555245be82af1c35eb67287eca7a123c71e8bd60681ae9fe8563
+2026-01-08 15:22:15,368 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/market/index?timestamp=1767856934707&symbol=eth_usdt "HTTP/1.1 200 OK"
+2026-01-08 15:22:16,096 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:16,098 [INFO] sign_str=amount=0.1&leverage=100&price=2975&side=1&symbol=eth_usdt&timestamp=1767856935559&type=1
+2026-01-08 15:22:16,099 [INFO] signature=4b58e46b8887a85ae7a3477672678b2b31f96eaa523436a2b8b5bdb4851fd9b4
+2026-01-08 15:22:16,530 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-08 15:22:17,472 [INFO] HTTP Request: GET https://openapi.dev6688.me/open-api/v2/server/time "HTTP/1.1 200 OK"
+2026-01-08 15:22:17,474 [INFO] sign_str=amount=0.1&leverage=100&price=2800&side=1&symbol=eth_usdt&timestamp=1767856937235&type=1
+2026-01-08 15:22:17,475 [INFO] signature=381b6def2727bede35464ae5f7c07b219b929a242be6c622f1c0dde53b9037df
+2026-01-08 15:22:17,902 [INFO] HTTP Request: POST https://openapi.dev6688.me/open-api/v2/order/open "HTTP/1.1 200 OK"
+2026-01-09 11:43:27,064 [INFO] Tortoise-ORM shutdown
+2026-04-15 16:11:14,673 [INFO] Tortoise-ORM shutdown
+2026-04-21 16:32:47,015 [INFO] Tortoise-ORM shutdown
+2026-04-22 11:03:19,993 [INFO] Tortoise-ORM shutdown
+2026-04-22 11:06:25,023 [INFO] Tortoise-ORM shutdown
+2026-04-22 11:06:37,194 [INFO] Tortoise-ORM shutdown
+2026-04-23 18:24:40,341 [INFO] Tortoise-ORM shutdown
+2026-04-24 15:37:54,834 [INFO] Tortoise-ORM shutdown
+2026-04-24 15:38:25,367 [INFO] Tortoise-ORM shutdown
+2026-04-24 15:51:37,942 [INFO] Tortoise-ORM shutdown
+2026-04-24 15:57:01,921 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:02:03,614 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:05:42,780 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:08:13,798 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:24:05,036 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:26:21,361 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:33:35,925 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:34:05,765 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 16:35:13,582 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:39:03,331 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 16:43:52,308 [INFO] Tortoise-ORM shutdown
+2026-04-24 16:44:41,169 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:46:19,010 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:46:47,786 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:49:51,535 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:52:14,227 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:52:29,936 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:53:22,910 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 16:53:39,512 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 17:37:28,607 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 17:37:52,362 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 17:41:20,305 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 17:51:49,377 [INFO] Tortoise-ORM shutdown
+2026-04-24 17:55:30,348 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 17:56:18,879 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 17:58:07,896 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 17:58:45,592 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:03:35,840 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:11:07,697 [INFO] Tortoise-ORM shutdown
+2026-04-24 18:11:50,413 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:13:47,638 [INFO] Tortoise-ORM shutdown
+2026-04-24 18:14:38,513 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:25:38,608 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 18:26:03,800 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:28:27,537 [INFO] Tortoise-ORM shutdown
+2026-04-24 18:29:04,658 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 18:39:27,504 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 18:39:58,439 [INFO] Tortoise-ORM shutdown
+2026-04-24 18:40:13,175 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:46:15,398 [INFO] Tortoise-ORM shutdown
+2026-04-24 18:46:52,256 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 18:57:33,497 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:00:35,676 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:01:30,149 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:02:50,251 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:05:45,426 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 19:06:20,341 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:06:41,774 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 19:07:25,360 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:12:45,735 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:13:33,313 [INFO] Tortoise-ORM shutdown
+2026-04-24 19:13:47,947 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:14:23,549 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 19:15:07,272 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:18:02,119 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:18:04,572 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:18:13,586 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:20:40,709 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:20:47,007 [INFO] Tortoise-ORM shutdown
+2026-04-24 19:20:59,483 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:35:46,265 [INFO] Tortoise-ORM shutdown
+2026-04-24 19:36:51,825 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:40:17,024 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:40:33,568 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:40:41,150 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:41:09,618 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:41:17,961 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:41:21,859 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:41:44,896 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 19:57:37,232 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:00:55,599 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:01:04,361 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:01:07,848 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:01:17,868 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:01:18,685 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:01:20,894 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:01:27,734 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:01:30,419 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:10:46,054 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:10:50,137 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:11:00,419 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:11:01,379 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:11:02,198 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:00,582 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:06,053 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:17,566 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:18,396 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:23,187 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:28,784 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:12:32,844 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 20:18:32,970 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:18:45,270 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:18:53,693 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:19:00,346 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:19:08,725 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:19:22,554 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:19:30,799 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:29:03,483 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:29:26,670 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:29:38,633 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 20:29:52,347 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:31:05,562 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:31:22,999 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:32:35,478 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:32:44,759 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 20:39:55,268 [INFO] Tortoise-ORM shutdown
+2026-04-24 20:40:10,693 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2026-04-24 20:40:31,478 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 20:40:33,855 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 20:40:37,149 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-24 20:59:53,457 [INFO] Tortoise-ORM shutdown
+2026-04-24 21:00:31,433 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-04-24 21:02:00,111 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-04-24 21:02:29,148 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-04-24 21:03:08,098 [INFO] Tortoise-ORM shutdown
+2026-04-24 21:03:25,752 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:03:30,167 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:03:50,482 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:04:11,594 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:04:37,841 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:04:58,618 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:05:20,218 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-24 21:07:25,923 [INFO] Tortoise-ORM shutdown
+2026-04-24 21:10:25,930 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-24 21:11:24,697 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-04-24 21:11:33,122 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-24 21:11:47,630 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-24 21:11:56,200 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-24 21:12:05,748 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 400 Bad Request"
+2026-04-27 16:53:26,008 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-27 16:53:38,324 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-04-27 17:00:11,491 [INFO] Tortoise-ORM shutdown
+2026-04-27 17:01:22,193 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:01:26,656 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:01:47,799 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:02:12,511 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:02:34,322 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:02:54,090 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:03:18,735 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:03:38,456 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:03:43,169 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:04:04,544 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:04:32,242 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:04:55,027 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:05:19,423 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:05:41,726 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:13:36,557 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:13:40,573 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:14:03,833 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:14:26,400 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:14:49,709 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:15:09,961 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:15:32,986 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:22:22,675 [INFO] Tortoise-ORM shutdown
+2026-04-27 17:22:47,846 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:22:50,297 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:22:53,649 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:23:17,334 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:23:20,663 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:23:24,261 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:23:49,646 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:23:54,728 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:24:21,235 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:24:45,286 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:25:10,346 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:25:36,817 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:26:00,433 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:26:38,555 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-04-27 17:34:09,588 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:34:12,462 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:34:16,144 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-04-27 17:34:17,501 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:34:20,805 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:34:41,694 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:34:59,990 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:35:22,694 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:35:42,422 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:36:07,444 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:49:23,837 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:49:29,089 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:49:47,595 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:50:43,880 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:51:34,613 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:52:14,920 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:52:57,249 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-27 17:53:36,802 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:20:55,885 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:20:58,303 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:21:21,237 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:22:09,889 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:22:44,641 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:23:40,209 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:24:42,954 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-13 16:25:33,651 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:32:31,892 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:32:49,013 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:33:38,487 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:34:11,193 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:35:03,944 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:36:00,650 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 15:36:50,115 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:05:43,755 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:06:09,442 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:07:08,938 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:07:52,140 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:09:00,345 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:09:59,604 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:11:05,948 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:13:50,272 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:14:15,321 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:15:02,436 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:15:38,196 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:16:37,516 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:17:39,664 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:18:28,945 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:28:30,040 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:28:51,166 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:29:49,677 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:30:24,871 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:31:22,602 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:32:10,703 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:33:00,829 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:34:09,586 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:34:36,015 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:35:28,655 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:35:59,822 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:36:55,881 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:37:56,304 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-15 16:38:50,379 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:47:44,138 [INFO] Tortoise-ORM shutdown
+2026-05-25 16:52:31,145 [INFO] Tortoise-ORM shutdown
+2026-05-25 16:57:33,000 [INFO] Tortoise-ORM shutdown
+2026-05-25 17:13:54,800 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:20:22,657 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 18:01:48,878 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 18:01:51,748 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 18:01:55,306 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 18:02:11,029 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 15:36:05,097 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 16:27:33,960 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 16:27:36,630 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 16:27:40,151 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:02:22,576 [INFO] Tortoise-ORM shutdown
+2026-05-26 17:03:06,220 [INFO] HTTP Request: GET http://127.0.0.1:10000/uc/app-config-switch/index-config "HTTP/1.1 404 Not Found"
+2026-05-26 17:03:31,586 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-05-26 17:19:09,062 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-05-26 17:22:25,563 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:22:28,498 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:22:33,148 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:23:37,660 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:23:40,338 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:23:44,028 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:24:01,552 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:24:28,948 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:24:49,652 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:25:45,103 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:25:53,585 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:26:16,258 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:26:21,485 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:26:37,629 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:26:39,532 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:26:53,848 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:26:56,529 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:27:00,334 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 17:27:13,885 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:27:24,094 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:27:32,229 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:28:01,597 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:28:37,832 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:28:49,523 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 17:29:23,306 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:31:31,484 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:31:34,280 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:31:38,029 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:32:22,539 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:41:46,669 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:41:49,603 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:41:53,260 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:41:56,847 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:41:59,682 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:42:03,404 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:55:22,012 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:55:24,816 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:55:28,962 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-26 21:55:29,810 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:55:39,439 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:55:55,353 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:56:36,699 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:56:46,068 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:57:00,335 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 21:59:48,583 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-26 22:14:20,314 [INFO] Tortoise-ORM shutdown
+2026-06-15 14:18:46,768 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:18:51,936 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:19:05,869 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:19:28,385 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:19:34,945 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:19:59,546 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:28:27,027 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 14:30:04,046 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:30:05,665 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:30:08,588 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config/ "HTTP/1.1 200 OK"
+2026-06-15 14:30:10,455 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:30:12,933 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 406 Not Acceptable"
+2026-06-15 14:30:14,308 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config?q=%2500 "HTTP/1.1 200 OK"
+2026-06-15 14:30:15,861 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:31:13,725 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:32:45,452 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:32:47,064 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config?invalidParam=abc%20&invalidParam=abc+ "HTTP/1.1 200 OK"
+2026-06-15 14:32:48,818 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:32:50,371 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config?_t=1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890&_t=1234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890 "HTTP/1.1 200 OK"
+2026-06-15 14:32:52,020 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:32:53,693 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:32:55,496 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 14:32:57,060 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 15:13:23,437 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 15:31:07,633 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 15:33:31,688 [INFO] Tortoise-ORM shutdown
+2026-06-15 15:35:31,691 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:37:18,402 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:37:54,561 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:47:11,358 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:49:54,931 [INFO] HTTP Request: GET http://127.0.0.1:10000/uc/app-config-switch/index-config "HTTP/1.1 502 Bad Gateway"
+2026-06-15 15:56:34,561 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:57:23,093 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:57:40,619 [INFO] Tortoise-ORM shutdown
+2026-06-15 15:59:17,419 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 15:59:52,837 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 16:04:25,581 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 16:08:09,850 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-15 16:21:50,982 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-15 17:08:58,264 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-15 17:09:01,634 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-15 17:09:06,081 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-16 11:14:50,729 [INFO] Tortoise-ORM shutdown
+2026-06-16 14:17:23,084 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:17:58,477 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-16 14:18:01,656 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-16 14:18:05,550 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-16 14:18:46,388 [INFO] HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-16 14:22:50,260 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:01,844 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:04,258 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:06,226 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:08,330 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:10,297 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:12,253 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:14,263 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-16 14:23:16,066 [INFO] HTTP Request: GET https://devapi.dev6688.me/uc/app-config-switch/index-config "HTTP/1.1 200 OK"
+2026-06-24 14:59:18,239 [INFO] Tortoise-ORM shutdown
+2026-06-24 15:00:00,554 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-06-24 15:00:11,087 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-06-24 15:03:34,734 [INFO] Tortoise-ORM shutdown
+2026-06-24 15:07:23,847 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-24 15:10:39,559 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:10:42,644 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:10:46,612 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:14:18,159 [INFO] Tortoise-ORM shutdown
+2026-06-24 15:14:34,453 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:14:37,421 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:14:41,280 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:15:05,996 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-24 15:19:31,828 [INFO] Tortoise-ORM shutdown
+2026-06-24 15:19:53,092 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:20:15,054 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:20:34,999 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:20:56,892 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:21:16,985 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:21:38,751 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:22:38,758 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:23:00,603 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:25:20,652 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:25:42,392 [INFO] HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-06-24 15:52:09,834 [INFO] HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-25 10:42:55,974 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:42:57,978 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:42:59,913 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:01,840 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:03,720 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:05,654 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:07,506 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:09,498 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:11,316 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:43:13,184 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 403 Forbidden"
+2026-06-25 10:47:32,344 [INFO] HTTP Request: POST https://devapi.dev6688.me/uc/register/email "HTTP/1.1 200 OK"
+2026-06-25 10:53:21,584 [INFO] HTTP Request: POST https://api.alpha-ex.org/uc/register/email "HTTP/1.1 200 OK"
+2026-07-10 16:14:53,144 [INFO] Tortoise-ORM shutdown
+2026-07-13 10:36:25,937 [INFO] Tortoise-ORM shutdown
